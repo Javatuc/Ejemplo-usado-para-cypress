@@ -1,0 +1,12 @@
+h3,h2,h1,p{
+    color:white;
+}
+/* los 2 de abajo son mas que nada para editar los iconos de bootstrap y el group text */
+.input-group-text{
+    border:white;
+    background-color:grey;
+  };
+
+i{
+    background-color: grey;
+  };

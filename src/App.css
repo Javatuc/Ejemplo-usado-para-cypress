@@ -1,0 +1,41 @@
+.app{
+  background-color:black;
+  color:white;
+}
+button{
+  color:white;
+}
+.App {
+  text-align: center;
+  background-color:black;
+}
+.App img{
+  background-color:grey;
+}
+p,h1,h2,h3{
+  color:white;
+}
+/*Es el logo de react editado un poco para que quede bien con el svg del banco de bootstrap-icons*/
+.App-logo {
+  height: 10vmin;
+  width: 10vmin;
+  background-color: white;
+  border-radius:50%;
+  overflow: hidden; 
+  margin: auto; 
+}
+/*animacion de react para el circulo del banco*/
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

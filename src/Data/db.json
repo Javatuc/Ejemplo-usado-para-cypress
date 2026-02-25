@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1721672980788",
+      "name": "Gerardo Ruiz",
+      "cuit": "27030400490",
+      "email": "gerardo@outlook.com",
+      "dir": "Las rosas 3042",
+      "tipo_cuenta": "Caja de Ahorro",
+      "telefono": "3814342039"
+    },
+    {
+      "id": "1721673191852",
+      "name": "Javier Correa",
+      "cuit": "30214993234",
+      "email": "a@gmail.com",
+      "dir": "Colombia 3043",
+      "tipo_cuenta": "Cuenta Unica",
+      "telefono": "03814032040"
+    },
+    {
+      "id": "1771972947730",
+      "name": "Leandro Javier Carreras Varas",
+      "cuit": "20173514930",
+      "email": "leandrovatuc@gmail.com",
+      "dir": "Calle siempre viva 3243",
+      "tipo_cuenta": "Cuenta Sueldo",
+      "telefono": "3814340000"
+    },
+    {
+      "id": "1771972999784",
+      "name": "Leandro Javier Carreras Varas",
+      "cuit": "20173514930",
+      "email": "leandrovatuc@gmail.com",
+      "dir": "Calle siempre viva 3243",
+      "tipo_cuenta": "Cuenta Sueldo",
+      "telefono": "3814340000"
+    }
+  ]
+}
