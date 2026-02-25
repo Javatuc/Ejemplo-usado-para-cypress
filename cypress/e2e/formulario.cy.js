@@ -1,0 +1,27 @@
+describe('template formulario', () => {
+  it('passes', () => {
+    cy.visit('http://localhost:3000')
+    
+    cy.get('[name="name"]')
+      .type('Leandro Javier Carreras Varas')
+      .should('have.value', 'Leandro Javier Carreras Varas')
+    cy.get('button.mr-2').click()
+    cy.get('[name="cuit"]')
+      .type('20173514930')
+      .should('have.value', '20173514930')
+    cy.get('[name="email"]')
+      .type('leandrovatuc@gmail.com')
+      .should('have.value', 'leandrovatuc@gmail.com')
+    cy.get('[name="dir"]')
+      .type('Calle siempre viva 3243')
+      .should('have.value', 'Calle siempre viva 3243')
+    cy.get('[name="tipo_cuenta"]')
+      .select('Cuenta Sueldo')
+      .should('have.value', 'Cuenta Sueldo')
+    cy.get('[name="telefono"]')
+      .type('3814340000')
+      .should('have.value', '3814340000')
+    cy.get('button.mr-2').click()
+    
+  })
+})
